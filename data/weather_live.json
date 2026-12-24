@@ -1,338 +1,778 @@
 [
   {
+    "city": "New York",
+    "temp": 16.39,
+    "humidity": 97,
+    "wind": 7.72,
+    "pressure": 1004,
+    "timestamp": 1798136716
+  },
+  {
     "city": "Los Angeles",
-    "temp": 9.02,
-    "humidity": 36,
-    "wind": 2.57,
+    "temp": 13.97,
+    "humidity": 27,
+    "wind": 4.12,
     "pressure": 1026,
-    "timestamp": 1798106137
+    "timestamp": 1798136826
   },
   {
     "city": "Chicago",
-    "temp": -4.43,
-    "humidity": 74,
+    "temp": -4.68,
+    "humidity": 72,
     "wind": 10.8,
-    "pressure": 1000,
-    "timestamp": 1798105674
+    "pressure": 1004,
+    "timestamp": 1798136855
+  },
+  {
+    "city": "Houston",
+    "temp": 8.56,
+    "humidity": 41,
+    "wind": 5.66,
+    "pressure": 1025,
+    "timestamp": 1798137002
   },
   {
     "city": "Phoenix",
-    "temp": 4.82,
-    "humidity": 31,
-    "wind": 1.54,
-    "pressure": 1027,
-    "timestamp": 1798106100
+    "temp": 9.51,
+    "humidity": 26,
+    "wind": 0.45,
+    "pressure": 1028,
+    "timestamp": 1798136373
   },
   {
     "city": "Philadelphia",
-    "temp": 17.46,
+    "temp": 19.11,
     "humidity": 95,
-    "wind": 7.72,
-    "pressure": 1009,
-    "timestamp": 1798106093
+    "wind": 7.2,
+    "pressure": 1002,
+    "timestamp": 1798137000
+  },
+  {
+    "city": "San Antonio",
+    "temp": 10.01,
+    "humidity": 36,
+    "wind": 2.06,
+    "pressure": 1026,
+    "timestamp": 1798137116
+  },
+  {
+    "city": "San Diego",
+    "temp": 15.4,
+    "humidity": 25,
+    "wind": 3.09,
+    "pressure": 1025,
+    "timestamp": 1798136952
   },
   {
     "city": "Dallas",
-    "temp": -0.5,
-    "humidity": 63,
-    "wind": 3.09,
-    "pressure": 1022,
-    "timestamp": 1798106085
+    "temp": 6.07,
+    "humidity": 40,
+    "wind": 5.81,
+    "pressure": 1025,
+    "timestamp": 1798136488
   },
   {
     "city": "San Jose",
-    "temp": 6.18,
-    "humidity": 70,
+    "temp": 9.49,
+    "humidity": 63,
     "wind": 2.06,
+    "pressure": 1025,
+    "timestamp": 1798137087
+  },
+  {
+    "city": "Austin",
+    "temp": 8.99,
+    "humidity": 36,
+    "wind": 1.54,
     "pressure": 1026,
-    "timestamp": 1798106111
+    "timestamp": 1798136991
   },
   {
     "city": "Jacksonville",
-    "temp": 23.01,
-    "humidity": 92,
-    "wind": 6.17,
+    "temp": 16.04,
+    "humidity": 86,
+    "wind": 7.72,
     "pressure": 1009,
-    "timestamp": 1798106049
+    "timestamp": 1798136869
   },
   {
     "city": "Fort Worth",
-    "temp": -1.5,
-    "humidity": 62,
-    "wind": 3.6,
-    "pressure": 1022,
-    "timestamp": 1798105983
+    "temp": 5.73,
+    "humidity": 39,
+    "wind": 4.12,
+    "pressure": 1025,
+    "timestamp": 1798136534
+  },
+  {
+    "city": "Columbus",
+    "temp": -0.13,
+    "humidity": 71,
+    "wind": 8.75,
+    "pressure": 1009,
+    "timestamp": 1798136857
+  },
+  {
+    "city": "Charlotte",
+    "temp": 12.09,
+    "humidity": 85,
+    "wind": 5.66,
+    "pressure": 1005,
+    "timestamp": 1798136711
   },
   {
     "city": "San Francisco",
-    "temp": 7.62,
-    "humidity": 70,
-    "wind": 3.09,
-    "pressure": 1026,
-    "timestamp": 1798106101
+    "temp": 9.87,
+    "humidity": 68,
+    "wind": 2.68,
+    "pressure": 1024,
+    "timestamp": 1798136878
   },
   {
     "city": "Indianapolis",
-    "temp": -1.81,
-    "humidity": 76,
+    "temp": -1.23,
+    "humidity": 65,
     "wind": 10.8,
-    "pressure": 1006,
-    "timestamp": 1798106100
+    "pressure": 1010,
+    "timestamp": 1798137065
   },
   {
     "city": "Seattle",
-    "temp": 5.45,
+    "temp": 6.66,
     "humidity": 94,
-    "wind": 5.14,
-    "pressure": 1009,
-    "timestamp": 1798106162
+    "wind": 2.06,
+    "pressure": 1006,
+    "timestamp": 1798136400
   },
   {
     "city": "Denver",
-    "temp": -7.48,
-    "humidity": 37,
-    "wind": 3.58,
-    "pressure": 1018,
-    "timestamp": 1798105800
+    "temp": 3.84,
+    "humidity": 32,
+    "wind": 2.68,
+    "pressure": 1013,
+    "timestamp": 1798137132
   },
   {
     "city": "Washington",
-    "temp": -4.77,
-    "humidity": 92,
-    "wind": 1.12,
-    "pressure": 1020,
-    "timestamp": 1798105805
+    "temp": -3.93,
+    "humidity": 88,
+    "wind": 1.53,
+    "pressure": 1010,
+    "timestamp": 1798137027
+  },
+  {
+    "city": "Boston",
+    "temp": 15.24,
+    "humidity": 83,
+    "wind": 13.89,
+    "pressure": 1010,
+    "timestamp": 1798136941
   },
   {
     "city": "El Paso",
-    "temp": -2.64,
-    "humidity": 30,
-    "wind": 3.09,
-    "pressure": 1027,
-    "timestamp": 1798106100
+    "temp": 2.9,
+    "humidity": 20,
+    "wind": 1.54,
+    "pressure": 1029,
+    "timestamp": 1798137137
   },
   {
     "city": "Nashville",
-    "temp": 1.92,
-    "humidity": 69,
-    "wind": 6.17,
-    "pressure": 1013,
-    "timestamp": 1798105755
+    "temp": 3.08,
+    "humidity": 51,
+    "wind": 7.72,
+    "pressure": 1014,
+    "timestamp": 1798137139
   },
   {
     "city": "Detroit",
-    "temp": 6.92,
-    "humidity": 69,
-    "wind": 14.92,
-    "pressure": 997,
-    "timestamp": 1798105956
+    "temp": -1.79,
+    "humidity": 67,
+    "wind": 11.32,
+    "pressure": 1005,
+    "timestamp": 1798137081
   },
   {
     "city": "Oklahoma City",
-    "temp": -4.42,
-    "humidity": 69,
-    "wind": 3.6,
-    "pressure": 1021,
-    "timestamp": 1798106210
+    "temp": 3.66,
+    "humidity": 37,
+    "wind": 6.69,
+    "pressure": 1022,
+    "timestamp": 1798136875
   },
   {
     "city": "Portland",
-    "temp": 6.69,
+    "temp": 7.82,
     "humidity": 94,
-    "wind": 5.14,
-    "pressure": 1013,
-    "timestamp": 1798105806
+    "wind": 5.66,
+    "pressure": 1007,
+    "timestamp": 1798136894
   },
   {
     "city": "Las Vegas",
-    "temp": 0.75,
-    "humidity": 42,
-    "wind": 2.06,
-    "pressure": 1029,
-    "timestamp": 1798106126
+    "temp": 5.75,
+    "humidity": 31,
+    "wind": 1.54,
+    "pressure": 1031,
+    "timestamp": 1798136873
   },
   {
     "city": "Memphis",
-    "temp": 0.45,
-    "humidity": 59,
-    "wind": 4.63,
-    "pressure": 1016,
-    "timestamp": 1798105966
+    "temp": 2.46,
+    "humidity": 48,
+    "wind": 7.72,
+    "pressure": 1017,
+    "timestamp": 1798136900
   },
   {
     "city": "Louisville",
-    "temp": 0.56,
-    "humidity": 71,
-    "wind": 8.23,
-    "pressure": 1009,
-    "timestamp": 1798106100
+    "temp": 1.02,
+    "humidity": 58,
+    "wind": 7.2,
+    "pressure": 1012,
+    "timestamp": 1798137106
   },
   {
     "city": "Baltimore",
-    "temp": 16.89,
-    "humidity": 95,
-    "wind": 8.23,
-    "pressure": 1007,
-    "timestamp": 1798106192
+    "temp": 17.88,
+    "humidity": 96,
+    "wind": 3.6,
+    "pressure": 1001,
+    "timestamp": 1798137002
+  },
+  {
+    "city": "Milwaukee",
+    "temp": -5.96,
+    "humidity": 74,
+    "wind": 10.29,
+    "pressure": 1001,
+    "timestamp": 1798137144
   },
   {
     "city": "Albuquerque",
-    "temp": -6.65,
-    "humidity": 42,
+    "temp": 0.08,
+    "humidity": 30,
     "wind": 3.09,
-    "pressure": 1026,
-    "timestamp": 1798106101
+    "pressure": 1029,
+    "timestamp": 1798136892
   },
   {
     "city": "Tucson",
-    "temp": 1.2,
-    "humidity": 40,
-    "wind": 1.5,
+    "temp": 8.32,
+    "humidity": 22,
+    "wind": 1.54,
+    "pressure": 1027,
+    "timestamp": 1798137079
+  },
+  {
+    "city": "Fresno",
+    "temp": 5.83,
+    "humidity": 81,
+    "wind": 2.57,
+    "pressure": 1027,
+    "timestamp": 1798136985
+  },
+  {
+    "city": "Mesa",
+    "temp": 9.39,
+    "humidity": 25,
+    "wind": 3.6,
+    "pressure": 1028,
+    "timestamp": 1798136928
+  },
+  {
+    "city": "Sacramento",
+    "temp": 8.3,
+    "humidity": 73,
+    "wind": 3.58,
     "pressure": 1026,
-    "timestamp": 1798106155
+    "timestamp": 1798137160
   },
   {
     "city": "Atlanta",
-    "temp": 10.77,
-    "humidity": 81,
-    "wind": 5.14,
-    "pressure": 1010,
-    "timestamp": 1798106107
+    "temp": 4.86,
+    "humidity": 60,
+    "wind": 6.69,
+    "pressure": 1012,
+    "timestamp": 1798136412
   },
   {
     "city": "Kansas City",
-    "temp": -5.41,
-    "humidity": 64,
-    "wind": 4.63,
+    "temp": -2.09,
+    "humidity": 52,
+    "wind": 7.72,
+    "pressure": 1014,
+    "timestamp": 1798136866
+  },
+  {
+    "city": "Colorado Springs",
+    "temp": -1.24,
+    "humidity": 28,
+    "wind": 0.89,
     "pressure": 1013,
-    "timestamp": 1798105790
+    "timestamp": 1798137002
   },
   {
     "city": "Miami",
-    "temp": 24.57,
-    "humidity": 83,
-    "wind": 4.12,
-    "pressure": 1012,
-    "timestamp": 1798106068
+    "temp": 29.61,
+    "humidity": 67,
+    "wind": 7.72,
+    "pressure": 1013,
+    "timestamp": 1798136571
+  },
+  {
+    "city": "Raleigh",
+    "temp": 16.97,
+    "humidity": 94,
+    "wind": 1.6,
+    "pressure": 1006,
+    "timestamp": 1798136968
   },
   {
     "city": "Omaha",
-    "temp": -5.86,
-    "humidity": 61,
-    "wind": 5.14,
-    "pressure": 1009,
-    "timestamp": 1798106192
+    "temp": -3.2,
+    "humidity": 55,
+    "wind": 10.29,
+    "pressure": 1012,
+    "timestamp": 1798137003
+  },
+  {
+    "city": "Long Beach",
+    "temp": 14.62,
+    "humidity": 29,
+    "wind": 1.54,
+    "pressure": 1026,
+    "timestamp": 1798137172
+  },
+  {
+    "city": "Virginia Beach",
+    "temp": 21.57,
+    "humidity": 95,
+    "wind": 4.63,
+    "pressure": 1004,
+    "timestamp": 1798137000
   },
   {
     "city": "Oakland",
-    "temp": 3.72,
-    "humidity": 74,
-    "wind": 3.58,
-    "pressure": 997,
-    "timestamp": 1798105844
+    "temp": -2.96,
+    "humidity": 63,
+    "wind": 8.94,
+    "pressure": 1003,
+    "timestamp": 1798136890
+  },
+  {
+    "city": "Minneapolis",
+    "temp": -9.51,
+    "humidity": 73,
+    "wind": 10.8,
+    "pressure": 1000,
+    "timestamp": 1798136780
+  },
+  {
+    "city": "Tulsa",
+    "temp": 4.15,
+    "humidity": 33,
+    "wind": 10.8,
+    "pressure": 1020,
+    "timestamp": 1798137080
   },
   {
     "city": "Tampa",
-    "temp": 23.55,
-    "humidity": 95,
-    "wind": 5.66,
-    "pressure": 1010,
-    "timestamp": 1798105663
+    "temp": 26.32,
+    "humidity": 82,
+    "wind": 8.75,
+    "pressure": 1009,
+    "timestamp": 1798136888
+  },
+  {
+    "city": "New Orleans",
+    "temp": 7.78,
+    "humidity": 58,
+    "wind": 7.2,
+    "pressure": 1021,
+    "timestamp": 1798136890
+  },
+  {
+    "city": "Wichita",
+    "temp": -1.31,
+    "humidity": 55,
+    "wind": 4.63,
+    "pressure": 1019,
+    "timestamp": 1798137084
   },
   {
     "city": "Arlington",
-    "temp": -1.06,
-    "humidity": 62,
-    "wind": 2.57,
-    "pressure": 1022,
-    "timestamp": 1798106135
+    "temp": 5.74,
+    "humidity": 42,
+    "wind": 3.6,
+    "pressure": 1025,
+    "timestamp": 1798137170
+  },
+  {
+    "city": "Bakersfield",
+    "temp": 7.14,
+    "humidity": 65,
+    "wind": 2.06,
+    "pressure": 1027,
+    "timestamp": 1798137185
+  },
+  {
+    "city": "Aurora",
+    "temp": 3.23,
+    "humidity": 32,
+    "wind": 4.12,
+    "pressure": 1014,
+    "timestamp": 1798137053
+  },
+  {
+    "city": "Cleveland",
+    "temp": 1.49,
+    "humidity": 71,
+    "wind": 8.23,
+    "pressure": 1006,
+    "timestamp": 1798137119
+  },
+  {
+    "city": "Anaheim",
+    "temp": 15.5,
+    "humidity": 23,
+    "wind": 2.68,
+    "pressure": 1026,
+    "timestamp": 1798137011
   },
   {
     "city": "Honolulu",
-    "temp": 22.3,
-    "humidity": 76,
-    "wind": 7.2,
-    "pressure": 1019,
-    "timestamp": 1798106402
+    "temp": 22.94,
+    "humidity": 70,
+    "wind": 4.12,
+    "pressure": 1020,
+    "timestamp": 1798137029
   },
   {
     "city": "Lexington",
-    "temp": 3,
-    "humidity": 75,
-    "wind": 10.29,
-    "pressure": 1009,
-    "timestamp": 1798106182
+    "temp": 0.35,
+    "humidity": 66,
+    "wind": 5.66,
+    "pressure": 1012,
+    "timestamp": 1798136939
+  },
+  {
+    "city": "Stockton",
+    "temp": 7.11,
+    "humidity": 73,
+    "wind": 4.12,
+    "pressure": 1026,
+    "timestamp": 1798137195
+  },
+  {
+    "city": "Corpus Christi",
+    "temp": 11.76,
+    "humidity": 28,
+    "wind": 4.12,
+    "pressure": 1027,
+    "timestamp": 1798137012
+  },
+  {
+    "city": "Henderson",
+    "temp": 5.65,
+    "humidity": 30,
+    "wind": 2.24,
+    "pressure": 1030,
+    "timestamp": 1798137198
   },
   {
     "city": "Riverside",
-    "temp": -3.64,
-    "humidity": 64,
+    "temp": 8.39,
+    "humidity": 23,
     "wind": 0,
-    "pressure": 1027,
-    "timestamp": 1798106188
+    "pressure": 1028,
+    "timestamp": 1798137199
+  },
+  {
+    "city": "Santa Ana",
+    "temp": 16.47,
+    "humidity": 24,
+    "wind": 2.57,
+    "pressure": 1025,
+    "timestamp": 1798137204
   },
   {
     "city": "St. Louis",
-    "temp": -2.82,
-    "humidity": 69,
-    "wind": 4.12,
-    "pressure": 1010,
-    "timestamp": 1798106180
+    "temp": 1.51,
+    "humidity": 43,
+    "wind": 7.72,
+    "pressure": 1012,
+    "timestamp": 1798137178
+  },
+  {
+    "city": "Pittsburgh",
+    "temp": 4.79,
+    "humidity": 81,
+    "wind": 5.14,
+    "pressure": 1007,
+    "timestamp": 1798137197
+  },
+  {
+    "city": "Cincinnati",
+    "temp": -0.33,
+    "humidity": 67,
+    "wind": 6.17,
+    "pressure": 1011,
+    "timestamp": 1798137042
   },
   {
     "city": "Anchorage",
-    "temp": -1.6,
-    "humidity": 85,
-    "wind": 3.09,
-    "pressure": 976,
-    "timestamp": 1798106403
+    "temp": -4.38,
+    "humidity": 80,
+    "wind": 0.89,
+    "pressure": 982,
+    "timestamp": 1798137001
   },
   {
     "city": "Greensboro",
-    "temp": 17.48,
-    "humidity": 87,
-    "wind": 5.14,
-    "pressure": 1004,
-    "timestamp": 1798106218
+    "temp": 15.71,
+    "humidity": 86,
+    "wind": 8.75,
+    "pressure": 1005,
+    "timestamp": 1798137054
+  },
+  {
+    "city": "Plano",
+    "temp": 5.03,
+    "humidity": 43,
+    "wind": 2.68,
+    "pressure": 1025,
+    "timestamp": 1798136682
+  },
+  {
+    "city": "Newark",
+    "temp": 17.39,
+    "humidity": 95,
+    "wind": 6.17,
+    "pressure": 1003,
+    "timestamp": 1798137213
   },
   {
     "city": "Lincoln",
-    "temp": -4.76,
-    "humidity": 55,
-    "wind": 6.17,
+    "temp": -1.75,
+    "humidity": 53,
+    "wind": 8.23,
     "pressure": 1011,
-    "timestamp": 1798106221
+    "timestamp": 1798136962
+  },
+  {
+    "city": "Orlando",
+    "temp": 25.17,
+    "humidity": 81,
+    "wind": 9.26,
+    "pressure": 1010,
+    "timestamp": 1798136924
+  },
+  {
+    "city": "Irvine",
+    "temp": 16.77,
+    "humidity": 30,
+    "wind": 0.89,
+    "pressure": 1025,
+    "timestamp": 1798137170
   },
   {
     "city": "Toledo",
-    "temp": 11.37,
-    "humidity": 65,
-    "wind": 1.32,
-    "pressure": 1034,
-    "timestamp": 1798106485
+    "temp": 8.56,
+    "humidity": 74,
+    "wind": 1.34,
+    "pressure": 1033,
+    "timestamp": 1798137220
+  },
+  {
+    "city": "Durham",
+    "temp": 17.87,
+    "humidity": 88,
+    "wind": 2.68,
+    "pressure": 1005,
+    "timestamp": 1798137000
+  },
+  {
+    "city": "Chula Vista",
+    "temp": 16.27,
+    "humidity": 22,
+    "wind": 3.09,
+    "pressure": 1025,
+    "timestamp": 1798137144
+  },
+  {
+    "city": "Fort Wayne",
+    "temp": -3.14,
+    "humidity": 70,
+    "wind": 10.8,
+    "pressure": 1007,
+    "timestamp": 1798137075
+  },
+  {
+    "city": "Jersey City",
+    "temp": 16.83,
+    "humidity": 96,
+    "wind": 7.72,
+    "pressure": 1003,
+    "timestamp": 1798137134
   },
   {
     "city": "St. Petersburg",
-    "temp": 3.34,
-    "humidity": 94,
-    "wind": 3,
-    "pressure": 1016,
-    "timestamp": 1798106497
+    "temp": 3.27,
+    "humidity": 93,
+    "wind": 2,
+    "pressure": 1019,
+    "timestamp": 1798137196
+  },
+  {
+    "city": "Laredo",
+    "temp": 13.16,
+    "humidity": 28,
+    "wind": 4.12,
+    "pressure": 1027,
+    "timestamp": 1798137227
   },
   {
     "city": "Madison",
-    "temp": 3.02,
-    "humidity": 74,
-    "wind": 6.26,
-    "pressure": 1014,
-    "timestamp": 1798106184
+    "temp": 3.62,
+    "humidity": 52,
+    "wind": 5.36,
+    "pressure": 1015,
+    "timestamp": 1798137229
+  },
+  {
+    "city": "Chandler",
+    "temp": 9.68,
+    "humidity": 24,
+    "wind": 1.79,
+    "pressure": 1028,
+    "timestamp": 1798137230
+  },
+  {
+    "city": "Buffalo",
+    "temp": 3.62,
+    "humidity": 80,
+    "wind": 10.8,
+    "pressure": 1004,
+    "timestamp": 1798137181
   },
   {
     "city": "Lubbock",
-    "temp": -3.84,
-    "humidity": 85,
-    "wind": 2.57,
+    "temp": 1.14,
+    "humidity": 62,
+    "wind": 6.17,
+    "pressure": 1024,
+    "timestamp": 1798137146
+  },
+  {
+    "city": "Scottsdale",
+    "temp": 9.63,
+    "humidity": 24,
+    "wind": 3.6,
+    "pressure": 1028,
+    "timestamp": 1798137234
+  },
+  {
+    "city": "Reno",
+    "temp": 3.33,
+    "humidity": 55,
+    "wind": 0.45,
     "pressure": 1023,
-    "timestamp": 1798106218
+    "timestamp": 1798137231
+  },
+  {
+    "city": "Glendale",
+    "temp": 9.94,
+    "humidity": 26,
+    "wind": 2.06,
+    "pressure": 1028,
+    "timestamp": 1798137236
+  },
+  {
+    "city": "Gilbert",
+    "temp": 9.76,
+    "humidity": 24,
+    "wind": 0.89,
+    "pressure": 1028,
+    "timestamp": 1798137238
+  },
+  {
+    "city": "North Las Vegas",
+    "temp": 6.36,
+    "humidity": 30,
+    "wind": 1.54,
+    "pressure": 1030,
+    "timestamp": 1798137240
+  },
+  {
+    "city": "Norfolk",
+    "temp": 15.16,
+    "humidity": 93,
+    "wind": 9.26,
+    "pressure": 1009,
+    "timestamp": 1798137242
+  },
+  {
+    "city": "Chesapeake",
+    "temp": 21.29,
+    "humidity": 90,
+    "wind": 7.72,
+    "pressure": 1004,
+    "timestamp": 1798137243
+  },
+  {
+    "city": "Garland",
+    "temp": 5.71,
+    "humidity": 40,
+    "wind": 4.47,
+    "pressure": 1025,
+    "timestamp": 1798137137
+  },
+  {
+    "city": "Irving",
+    "temp": 5.93,
+    "humidity": 41,
+    "wind": 5.14,
+    "pressure": 1025,
+    "timestamp": 1798137246
+  },
+  {
+    "city": "Hialeah",
+    "temp": 29.73,
+    "humidity": 68,
+    "wind": 7.72,
+    "pressure": 1013,
+    "timestamp": 1798136966
+  },
+  {
+    "city": "Fremont",
+    "temp": 8.68,
+    "humidity": 67,
+    "wind": 1.8,
+    "pressure": 1025,
+    "timestamp": 1798137056
+  },
+  {
+    "city": "Boise",
+    "temp": 4.17,
+    "humidity": 48,
+    "wind": 6.69,
+    "pressure": 1021,
+    "timestamp": 1798137250
+  },
+  {
+    "city": "Richmond",
+    "temp": 19.53,
+    "humidity": 78,
+    "wind": 4.63,
+    "pressure": 1003,
+    "timestamp": 1798136825
+  },
+  {
+    "city": "Baton Rouge",
+    "temp": 8.59,
+    "humidity": 49,
+    "wind": 6.17,
+    "pressure": 1021,
+    "timestamp": 1798137008
   }
 ]
